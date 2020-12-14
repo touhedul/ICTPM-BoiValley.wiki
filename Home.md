@@ -56,22 +56,28 @@ For selling a book user has to upload the book. It has two steps.
 ***
 
 After uploading the book admin can accept or delete the book. If admin accept the
-book, the book will be visible in the website.
+book, the book will be visible in the website. 
 For buying a book user has to click buy the book button. When any user buy any
 book the book immediately disappear from the website and a notication will send to
-the admin and the owner of the book.
+the admin and the owner of the book. 
 When admin get any notication that someone wants to buy any book, he will conrm
 the purchase. Book and money transaction has two steps.
+
 • Get the book from the seller. Give money from admin. Admin will give 10tk less
 then the price. This 10tk has taken as service charge.
+
 • Give book to the buyer and get the full price money.
 User can track his purchase. When a book is sold the status of the book is changed.
 When the purchase is complete the status of the book has changed again.
 Admin panel has many task to do.
+
 • Manage User - create, update, delete, activate, deactivate
+
 • Manage Books - update, delete, enable, disable
+
 • Manage Purchase - conrm by seller, conrm by buyer, get the book from seller,
 give the book to buyer, purchase complete.
+
 Admin can also view the full details of the application such as how many users, how
 many books, which user has buy which book, which user sells which book, how many
 book has bought buy a user, how many books has sell buy a user.
