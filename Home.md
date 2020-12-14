@@ -20,13 +20,17 @@ In the upcoming version it will also be helpful for the book shopkeepers.
 # 2 Overall Description
 ## 2.1 User Classes and Characteristics
 BoiValley has basically 2 types of users and admin.
+
 • Buyer
+
 • Seller
+
 ## 2.2 Product Functions
 BoiValley is a web application where university students can buy and sell their books.
 The basic function of the application is dened as
 
 • Upload the book for selling.
+
 • Order book to buy.
 
 Before using the main function of the software users have to be registered with the
