@@ -115,12 +115,17 @@ and delete any book.
 year. Auto suggestion will be given after given any key in the search bar.
 5. Buy Book : For buying any book user must be authenticated. When a book is
 bought a notication will be given to the seller as well as admin.
-## 3.2 Functional Requirements
+## 3.2 Coding Requirements
 The BoiValley website is being build on Laravel framework, php language, html, css,
 bootstarp, JavaScript, JQuery and MySql.
+
 Back-End - Laravel framework, php language
+
 Font-End - html, css, bootstarp, JavaScript, JQuery
+
 Database - MySql.
+
+IDE - VsCode
 
 
 
