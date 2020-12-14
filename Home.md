@@ -56,13 +56,15 @@ book to the buyer he will take the full money from the buyer.
 This is a web application. To use this application internet is required.
 
 ## 2.4 Design
-First step is login or register.After successful login or register user will redirect to dash-
+First step is to login or register.After successful login or register user will redirect to dash-
 board.
 Dashboard contains how many book user posted, how many book he bought and how
 many book he sold.
 For selling a book user has to upload the book. It has two steps.
+
 • From Fill Up Process with book details
-• Admin conrmation
+
+• Admin confirmation
 ***
 
 After uploading the book admin can accept or delete the book. If admin accept the
