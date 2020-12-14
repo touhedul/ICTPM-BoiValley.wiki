@@ -100,7 +100,7 @@ book has bought buy a user, how many books has sell buy a user.
 # 3 System Features
 BoiValley is a book buying and selling web software. So the main art of this product is
 to buy and sell books..
-## 3.1 Description and Priority
+## 3.1 Functional Requirements
 BoiValley has features that are main and also some are sub. But all the feature is
 necessary for this software.
 The features are given below -
