@@ -25,23 +25,29 @@ BoiValley has basically 2 types of users and admin.
 ## 2.2 Product Functions
 BoiValley is a web application where university students can buy and sell their books.
 The basic function of the application is dened as
+
 • Upload the book for selling.
 • Order book to buy.
+
 Before using the main function of the software users have to be registered with the
 following details
 Name, Email, Phone, Password, Department, Image,
 After register he/she can update his prole,change password,post a book for sell and
 order a book to buy.
+
 When uploading a book for sell the book should contains these details - book-name,
 author-name, description(optional),price, condition,display-image, extra-images
 After uploading the book , admin will check the book in website. If he accept the book
 , the book will be shown in the website and anyone can buy the book.
+
 If someone buy any book , admin will be notied. Admin will conrm the purchase.
 Then he will take the book from the seller and give it to the buyer. If admin or buyer
 nd any mismatch in the book he can discard the purchase.
+
 In the purchase process admin rst buy the book from the seller. He will buy the book
 for 10tk less then the actual price. This 10tk is for service charge. When admin give the
 book to the buyer he will take the full money from the buyer.
+
 ## 2.3 Operating Environment
 This is a web application. To use this application internet is required.
 
