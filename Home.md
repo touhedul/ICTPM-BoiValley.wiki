@@ -53,6 +53,8 @@ many book he sold.
 For selling a book user has to upload the book. It has two steps.
 • From Fill Up Process with book details
 • Admin conrmation
+***
+
 After uploading the book admin can accept or delete the book. If admin accept the
 book, the book will be visible in the website.
 For buying a book user has to click buy the book button. When any user buy any
@@ -131,3 +133,8 @@ A professional admin and some other helper people are required to maintain the f
 system. This is not only a online platform but also a oine system. Some things like
 book and money transaction has to done manually in oine. So some helping hand is
 required.
+***
+
+***
+
+***
